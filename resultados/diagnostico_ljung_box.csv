@@ -1,0 +1,3 @@
+Prueba,Estadistico,p_valor
+Ljung-Box (12),14.96,0.243
+Ljung-Box (24),27.69,0.273
