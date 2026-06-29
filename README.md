@@ -11,5 +11,5 @@
 ## Ejecutar en VS Code
 Instalar R y el kernel `IRkernel`, abrir esta carpeta y correr:
 ```r
-source("codigo/remision_leche_catedra_corregido.R")
+source("codigo/remision_leche.R")
 
